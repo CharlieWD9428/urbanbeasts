@@ -78,32 +78,6 @@
 
 ---
 
-## English (short version)
-
-**Urban Beasts** (stage name: *Vestaport*) is a free pixel-art **life simulation** game built with Godot 4. No in-app purchases.
-
-This repository hosts licenses, third-party notices, credits and an anti-scam statement. The game itself (source and builds) will be added here later.
-
-- **Code & build config** (scripts, scenes, shaders, export config, build/tool scripts) and **functional UI text**: GPL-3.0. Until the source is in this repository, corresponding source is available on written request per GPL-3.0 §6(d) — valid for at least 3 years from each release, open to any third party, at no more than the cost of distribution. Email `urban_beasts@qq.com` with the version number.
-- **Art & story text (including all translations)**: CC BY-NC-SA 4.0 — non-commercial, attribution, share-alike.
-- **Music & SFX** by Eric Matyas (soundimage.org): CC BY 4.0 — attribution required.
-- **Kenney assets**: CC0 1.0. **Zpix font**: MIT. **Godot Engine**: MIT.
-- **Builds are aggregates**: the code is GPL-3.0, art/story are CC BY-NC-SA 4.0, music is CC BY 4.0, third-party assets keep their own licenses. Each component keeps its own license.
-
-Official pages: <https://charliewalter.itch.io/urbanbeasts> and this GitHub repository.
-
-**You may not:**
-
-- Sell this game as a whole, or sell/pack its art or story assets (CC BY-NC-SA 4.0) — including "asset packs" and resold download links.
-- Use its art or story in commercial projects, or trace/redraw them and claim they are original.
-- Redistribute without the copyright and license notices.
-- Run paid groups or sell "beta keys / sponsor codes / official licenses" in this game's name — that is fraud, not fan work.
-- Use the names "Urban Beasts / 都市猛兽 / Vestaport" or the official logo as your own product name, or in a way that suggests you are the official source.
-
-If you paid for this game anywhere else, you were scammed — ask for a refund and report the seller.
-
----
-
 ## 仓库文件
 
 | 文件 | 内容 |
@@ -123,3 +97,107 @@ If you paid for this game anywhere else, you were scammed — ask for a refund a
 ---
 
 *Copyright (C) 2026 CharlieWalter。本作由一人开发，AI 辅助（插画为 AI 草图 + 作者精修，代码亦有人工智能辅助），已在游戏内如实声明。*
+
+---
+
+## English (full translation)
+
+**Urban Beasts · 都市猛兽**
+
+A pixel-art **life simulation** game built with Godot 4. The setting is Vestaport. Free, no in-app purchases, no paid unlocks.
+
+Current stage: in Alpha (the version number is on the itch.io page and at the bottom right of the main menu).
+
+This repository currently holds the licenses, third-party notices, credits and an anti-scam statement. **The game itself (source and builds) will be added later.**
+
+---
+
+### Official pages
+
+| Where | Address | Purpose |
+|---|---|---|
+| itch.io | <https://charliewalter.itch.io/urbanbeasts> | Downloads |
+| GitHub | <https://github.com/CharlieWD9428/urbanbeasts> | Repository and source |
+| Afdian | <https://ifdian.net/a/CharlieWalter> | Voluntary support (unlocks nothing) |
+| Email | urban_beasts@qq.com | Questions, collaboration, source requests |
+| Player group | QQ 729499942 / 203674859 | Feedback and chat |
+
+Anything you paid for on a third-party platform is a resale scam. Request a refund and report the seller to the platform. There is no paid edition, no "deluxe edition", and no "beta access".
+
+---
+
+### License summary
+
+| Content | Scope | License | Commercial use |
+|---|---|---|---|
+| **Code and build configuration** | GDScript, scenes, shaders, export config, build scripts, tool scripts | **GPL-3.0** (full text in [`LICENSE`](LICENSE)) | Allowed; derivative works must be released under GPL-3.0 with copyright and license notices kept |
+| **Functional text** | UI labels, system prompts, menu and button strings | **GPL-3.0** | Same as above |
+| **Story and setting text (including all translations)** | Dialogue, story, character settings, place names and world setting, plus every translation of them | **CC BY-NC-SA 4.0** (full text in [`LICENSES/CC-BY-NC-SA-4.0.txt`](LICENSES/CC-BY-NC-SA-4.0.txt)) | **Not allowed**; adaptations need attribution and the same license |
+| **Art assets** | Pixel art, tiles, character sprites, UI images | **CC BY-NC-SA 4.0** | **Not allowed**; adaptations need attribution and the same license |
+| **Music and sound effects** | Works by Eric Matyas | **CC BY 4.0** | Allowed, **attribution required** |
+| **Some sound effects and tiles** | Kenney asset packs | **CC0 1.0** | Allowed, no attribution needed |
+| **Pixel font** | Zpix v3.1.9 (SolidZORO) | **MIT** | Allowed |
+| **Game engine** | Godot Engine | **MIT** | Allowed |
+
+**A build is an aggregate**: it contains GPL-3.0 code, CC BY-NC-SA 4.0 art and story, CC BY 4.0 music, CC0 third-party assets, and MIT font and engine. Each component **keeps its own license**; the whole distribution package cannot be described as simply "GPL-3.0".
+
+Third-party components are itemized in [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md), credits are in [`CREDITS.md`](CREDITS.md), and the aggregate explanation is in [`NOTICE.md`](NOTICE.md).
+
+---
+
+### Source code and GPL-3.0
+
+**GPL-3.0 covers**: code, scenes, shaders, export config, build scripts, tool scripts, documentation that contains no third-party or NC material, and functional UI/system text.
+
+**It does not cover**: art assets, story and setting text and their translations (CC BY-NC-SA 4.0), music and sound effects (CC BY 4.0), third-party assets, font and engine (their own licenses). GPL-3.0 and CC BY-NC-SA 4.0 are incompatible, so the same file cannot carry both licenses. This project is handled as an aggregate: code and assets live in separate directories and files, each labelled with its own license, and are only combined at build time.
+
+The source is being prepared for publication. The target state is **corresponding source for each release, available on the same download page (itch.io) and in this repository**. During the transition it is provided by **written offer** under GPL-3.0 §6(d), on these terms:
+
+- The offer covers every release published in this repository and stays **valid for at least 3 years from the release date**;
+- It is **open to any third party**, not limited to buyers or any specific group;
+- How to get it: email **urban_beasts@qq.com** with the subject "source request + version number" and state which version you need; the author replies with a download address (a source package or the matching commit in this repository);
+- Any fee charged **does not exceed the actual cost of providing the source** (normally 0);
+- `SOURCE_OFFER.txt` is included with each distribution (template at the repository root).
+
+---
+
+### What you may do
+
+- **Play, record, stream, make videos**: no permission needed, just credit the source.
+- **Mods that only change code**: commercial use is allowed, but derivative works must be released under **GPL-3.0** with copyright and license notices kept (crediting CharlieWalter / Urban Beasts is recommended).
+- **Mods that adapt art or story**: **no commercial use**; credit the author and release the adapted assets under **CC BY-NC-SA 4.0**.
+- **Copy the code for your own game**: allowed, but your project must be open-sourced under GPL-3.0 with notices kept.
+- **Redraw sprites, adapt the story, translate the story**: welcome, subject to NC + SA (no commercial use, attribution, same license).
+- **Translate UI and system strings**: these are functional text and are handled under GPL-3.0.
+
+### What you may not do
+
+- Sell **the game as a whole** (including its CC BY-NC-SA art and story) or sell its **art or story assets**, including bundling them into a "pack", selling "resources", or selling download links.
+- Use the art or story in **commercial projects**, or trace/redraw them and claim they are original.
+- Redistribute with the copyright and license notices removed.
+- Run paid groups in this game's name, or sell "beta keys", "sponsor codes" or "official licenses" — that is fraud, not fan work.
+- Use "都市猛兽", "Urban Beasts", "Vestaport" or the official logo as the name of your own product, or in any way that suggests your work is official.
+
+> Under GPL-3.0 alone, anyone may sell **the pure code with art and story stripped out** at any price; but the complete game package contains CC BY-NC-SA art and story, so any paid distribution is commercial use of NC material, and therefore **the complete package may not be sold**.
+
+---
+
+### Repository files
+
+| File | Contents |
+|---|---|
+| [`LICENSE`](LICENSE) | Full text of GPL-3.0 |
+| [`SOURCE_OFFER.txt`](SOURCE_OFFER.txt) | Written-offer template shipped with builds |
+| [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md) | Scope of the art/story license |
+| [`LICENSES/CC-BY-NC-SA-4.0.txt`](LICENSES/CC-BY-NC-SA-4.0.txt) | Full legal text of CC BY-NC-SA 4.0 |
+| [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) | Itemized third-party code, assets and music |
+| [`NOTICE.md`](NOTICE.md) | Copyright notice, GPL scope and aggregate explanation |
+| [`CREDITS.md`](CREDITS.md) | Credits list |
+| [`docs/PLAYER_NOTICE.md`](docs/PLAYER_NOTICE.md) | The in-game "player notice" text |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Feedback and contribution rules |
+| [`SECURITY.md`](SECURITY.md) | Reporting vulnerabilities and resale scams |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Code of conduct |
+
+---
+
+*Copyright (C) 2026 CharlieWalter. This game is developed by one person with AI assistance (illustrations are AI sketches refined by the author, and the code was also written with AI assistance). This is stated honestly in-game as well.*
