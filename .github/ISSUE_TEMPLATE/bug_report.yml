@@ -1,0 +1,51 @@
+name: Bug 报告
+description: 报一个能复现的 bug（崩溃、坏档、界面错位、没声音等）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        没写清楚版本号、平台、复现步骤的，基本没法查，会被关掉。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - Windows
+        - Android
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      description: 主菜单右下角那一行，例如 V 0.1.75-ALPHA
+      placeholder: V 0.1.xx-ALPHA
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从启动开始一步步写，能稳定复现的写「每次都能」
+      placeholder: |
+        1. 启动游戏
+        2. 进入存档 2
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望发生什么 / 实际发生了什么
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图、日志、存档
+      description: 坏档请附存档文件（user://saves/slot_N.cfg）；截图直接拖进来
+    validations:
+      required: false

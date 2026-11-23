@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 官方下载页（itch.io）
+    url: https://charliewalter.itch.io/urbanbeasts
+    about: 本作永久免费。花钱买到的都是盗卖，请立刻退款并举报。
+  - name: 盗卖 / 安全问题举报
+    url: mailto:urban_beasts@qq.com
+    about: 发现盗卖、恶意 Mod、可导致坏档的问题，请发邮件（标题注明「盗卖举报」或「安全」）。

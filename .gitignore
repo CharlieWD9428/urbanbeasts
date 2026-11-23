@@ -1,0 +1,35 @@
+# Godot 缓存与导入产物
+.godot/
+**/.godot/
+*.godot_bak/
+*.translation
+*.tmp
+*.ctex
+*.md5
+
+# 导出产物（不进仓库，走发布页）
+export/
+*.apk
+*.pck
+*.zip
+*.aab
+*.exe
+
+# 存档与本地调试
+user://
+*.log
+*.log.stale_*
+
+# 截图、探针与 AI 协作记录（只留在作者磁盘）
+_shots/
+_agent/
+_tools/
+_work/
+_bak/
+build/
+snapshots/
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store

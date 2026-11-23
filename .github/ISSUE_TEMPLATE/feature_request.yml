@@ -1,0 +1,32 @@
+name: 建议
+description: 想要什么体验、哪里不好玩、数值 / 界面 / 剧情意见
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 你想要什么
+      description: 说具体。别只写「优化一下」「感觉不对」。
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么现在不对
+      description: 有数据更好（数值、耗时、帧数），有对比游戏更好（谁做对了）
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及范围
+      options:
+        - 主菜单 / UI
+        - 打工小游戏
+        - 剧情 / 角色
+        - 存档 / 设置
+        - 性能 / 声音
+        - 其他
+    validations:
+      required: true
