@@ -1,0 +1,31 @@
+Urban Beasts / 都市猛兽 — 对应源码书面要约（GPL-3.0 §6(d)）
+Urban Beasts — Written Offer for Corresponding Source (GPL-3.0 §6(d))
+
+适用版本 / Applies to: 本发行包标注的版本号（见游戏主菜单右下角与随包版本文件）
+Copyright (C) 2026 CharlieWalter
+
+一、要约内容 / What is offered
+本发行包中的程序部分（GDScript、场景、shader、导出配置、构建脚本、工具脚本，以及 UI/系统类功能性文本）
+以 GNU GPL v3.0 授权。本要约针对该程序部分的「对应源码」（GPL-3.0 §1 定义的 Corresponding Source），
+不含美术素材、剧情与设定文本及其翻译（CC BY-NC-SA 4.0）、音乐音效（CC BY 4.0）与第三方素材。
+
+二、获取方式 / How to obtain
+发邮件至 urban_beasts@qq.com，标题写「源码申请 + 版本号」/ "Source request + version"，
+说明需要的版本；作者提供可下载地址（源码包，或本仓库中对应的提交）。
+Email urban_beasts@qq.com with subject "Source request + <version>".
+
+三、要约条件 / Terms
+1. 有效期：自该版本发布之日起**至少三（3）年**。本要约在有效期内不可撤回。
+2. 对象：**对任何第三方开放**，不限于购买者、捐赠者或特定个人。
+3. 费用：不超过提供源码的实际成本（正常情况下为 0，通过 GitHub / 网盘下载）。
+4. 形式：机器可读的源码包（压缩档）或等价的可访问源码仓库提交。
+5. 随包分发：本文件应随每一份二进制发行包一同分发（GPL-3.0 §6(d)）。
+
+四、非源码内容的说明 / Non-source components
+美术、剧情、音乐与第三方素材不是 GPL-3.0 授权对象，其许可与署名要求见随包的
+LICENSE、LICENSES/CC-BY-NC-SA-4.0.txt、THIRD_PARTY_LICENSES.md、CREDITS.md。
+发行包为聚合体，各组件许可各自独立，GPL-3.0 不延伸至这些素材。
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the GNU General Public License v3.0 for more details.
